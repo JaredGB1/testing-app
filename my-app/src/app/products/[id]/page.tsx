@@ -252,7 +252,8 @@ export default function ProductDetailPage() {
           <p className={styles.description}>{product.description}</p>
 
           {/* Add to cart 
-          <button className={styles.addToCartButton}>Add To Cart</button>*/}
+            <button className={styles.addToCartButton}>Add To Cart</button>
+          */}
           
         </div>
       </div>
